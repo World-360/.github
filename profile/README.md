@@ -64,11 +64,20 @@
 
 ## 🧭 What you can do today
 
-| | |
-|:--|:--|
-| <img src="./assets/today-map.jpg" alt="The EarthOS map" width="280"> | **Explore the map.** Discover places that care for the Earth. The map shows sample places for now while the first venues join. |
-| <img src="./assets/today-journeys.jpg" alt="Guided EarthOS journeys" width="280"> | **Take a journey.** Six guided paths: feelings, nature, making, people, learning and quiet. |
-| <img src="./assets/today-pos.jpg" alt="World360 POS demo" width="280"> | **Try the World360 POS demo.** Runs a venue's tables, sales and team. Connecting existing POS systems is coming soon. |
+<table>
+  <tr>
+    <td width="40%"><img src="./assets/today-map.jpg" alt="The EarthOS map" width="100%"></td>
+    <td><b>Explore the map.</b> Discover places that care for the Earth. The map shows sample places for now while the first venues join.</td>
+  </tr>
+  <tr>
+    <td width="40%"><img src="./assets/today-journeys.jpg" alt="Guided EarthOS journeys" width="100%"></td>
+    <td><b>Take a journey.</b> Six guided paths: feelings, nature, making, people, learning and quiet.</td>
+  </tr>
+  <tr>
+    <td width="40%"><img src="./assets/today-pos.jpg" alt="World360 POS demo" width="100%"></td>
+    <td><b>Try the World360 POS demo.</b> Runs a venue's tables, sales and team. Connecting existing POS systems is coming soon.</td>
+  </tr>
+</table>
 
 👉 **[Enter EarthOS at earthos.world](https://earthos.world)**: free, and no sign-in needed to look around.
 
